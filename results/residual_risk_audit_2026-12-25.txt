@@ -1,0 +1,83 @@
+Residual-Risk Audit Receipt (2026-12-25)
+Paper: Spin-1 electromagnetic Teukolsky mode stability for sixteen branches and linearized strong cosmic censorship on Kerr-de Sitter black holes
+Status: PASS
+
+=== Upgrade 1: Outward Decimal Printing and Published Bound Audit ===
+1. Stress-tested the exact C99 FE_UPWARD outward decimal formatters dn(v) and up(v)
+   (padding by 2^-28 * |v| + 1e-300 before %.10g formatting) over 50,000 adversarial
+   and pseudo-random binary64 inputs against exact rational Fraction/Decimal arithmetic:
+   50000 values checked, bad_dn=0, bad_up=0.
+2. Audited every printf/fprintf call across code/kds_spin1_cert.c,
+   code/kds_spin1_scc_cert.c, and code/kds_spin1_scc_2d.c:
+   - Fixed code/kds_spin1_cert.c so all 8 upper-endpoint prints for r_-, r_+, r_c,
+     kappa_+, kappa_c, Omega_+, Omega_c, and the Casals-Teixeira da Costa radius use
+     up(...) instead of raw %.17g / %.12g formatting (matching dn(lo(...)) on lower ends).
+   - Verified code/kds_spin1_scc_cert.c uses outward dn()/up() and exact %a hex endpoints
+     for all certified bounds and patch joins.
+   - Verified code/kds_spin1_scc_2d.c uses inward up()/dn() for the closed subset of each
+     certified open rectangle and outward dn()/up() for beta_EM and |W_CH|.
+3. Rebuilt all six strict IEEE-754 binaries (-std=c99 -fno-fast-math -ffp-contract=off
+   -frounding-math -mno-fma -fno-builtin) at -O0 and -O2; objdump and ldd audit confirms
+   fma/hwsqrt/x87=0, libm=0, ldmxcsr=1 for ms_O2, ms_O0, 1d_O2, 1d_O0, 2d_O2, 2d_O0
+   (results/audit.txt).
+4. Replayed all 17 mode-stability (ms) jobs at -O0 and -O2 with the updated kds_spin1_cert.c
+   and verified 17/17 byte-identical -O0 == -O2 transcripts and exit codes.
+5. Cross-checked all 63 published numerical bounds in paper.md (Abstract, Theorems 1.1-1.3,
+   Tables 1-3, Sections 3.2-3.4) and intro/intro.md against archived replay transcripts
+   and exact Decimal/binary64 arithmetic: 63/63 checks pass, 0 inward-rounding issues.
+
+=== Upgrade 2: Paired Sabotage Controls ===
+1. Mode stability (code/kds_spin1_cert.c):
+   - Positive controls ctl_m1 and ctl_m2 pass with W=0 (rc=0, -O0 == -O2).
+   - Paired sabotage runs sab_m1 and sab_m2 detect the planted QNM with W=1 (rc=0, -O0 == -O2).
+   - Pole sabotage runs pole_m1 and pole_m2 reject at the named Frobenius pole gate
+     ("FAIL: Frobenius pole inside", rc=1, -O0 == -O2).
+   - Angular eigenvalue multiplicity checks lamtest_m2 and lamtest_m5 count 1 zero on the
+     single-eigenvalue square and 2 zeros on the two-eigenvalue square (rc=0, -O0 == -O2).
+2. 1D continuous branch (code/kds_spin1_scc_cert.c and code/jobs.txt):
+   - Fixed sab_subext: previous input (x0=1.20, x1=1.19) remained above the exact
+     extremality threshold x_ext = 1.0716281921 on Lambda M^2 = 3/50 and rejected at
+     (newton) rather than (subext). Updated code/jobs.txt to superextremal x0=1.00, x1=0.99
+     and added an explicit early subextremality gate in patch() of code/kds_spin1_scc_cert.c.
+   - Verified O2_1d_sab_subext and O0_1d_sab_subext are byte-identical and reject cleanly
+     with "STOP at x=1 (subext)" (rc=1).
+   - Verified the exact unsabotaged control at shared base parameters (x0=2.06640625,
+     x1=2.0654296875, del=0.0005, m=1) passes with rc=0 at both -O0 and -O2
+     ("CERTIFIED for every real a in [0.4986772651, 0.5001799902]: 0.01935782737 < beta_EM(a) < 0.01950268468, |W_CH(a)| > 0.4716442994").
+   - Verified all five paired mutations at those exact base parameters reject with rc=1
+     at their named gates (-O0 == -O2): sab_bmax -> (beta), sab_rf -> (ball),
+     sab_seed -> (newton), sab_m2 -> (newton), sab_m3 -> (newton).
+3. 2D open rectangles (code/kds_spin1_scc_2d.c):
+   - Unsabotaged control R2s passes with rc=0 (-O0 == -O2).
+   - All three paired mutations at exact R2s base parameters reject with rc=1 at their
+     named gates (-O0 == -O2): sab2d_bmax -> (beta), sab2d_rf -> (ball), sab2d_m3 -> (newton0).
+4. Full replay parity across all 58 jobs in code/jobs.txt: 58/58 -O0 == -O2 byte-identical.
+
+=== Upgrade 3: Adversarial Boundary-Hypothesis Scan (36-50 Digit mpmath) ===
+Independent Python/mpmath scan (50-digit arithmetic, 36-digit angular eigenvalue checks)
+across 1,527 boundary points covering every Theorem, Proposition, and Lemma hypothesis:
+- Scan A (Theorem 1.1 - CT radii, contour containment, Frobenius poles, conjugation):
+  222 points (8 parameter boxes x 9 corner/edge/center points; 150 radial/angular
+  conjugation symmetry points across m=1..5). Violations: 0.
+- Scan B (Proposition 2.1 - large-l angular decomposition, R^+ >= 0, spectral bounds):
+  318 points (300 boundary points across alpha in [1e-6, 0.05], z -> +-1, m in {1,2,3,5,10};
+  18 direct 36-digit angular eigenvalue checks). Violations: 0.
+- Scan C (Theorem 1.2 - 1D slice monotonicity, extremality boundary, 28 segments, 27 joins):
+  347 points (250 points on [1.4375, 2.216796875] giving sup d(a^2)/dx = -0.60890756 <= -0.608303;
+  42 points straddling x_ext = 1.0716281921 confirming x=1.00 < x_ext < x=1.20;
+  all 28 segment files and 27 exact hex joins with worst forward ratio 0.899508 < 0.8996).
+  Violations: 0.
+- Scan D (Lemma 3.1 and Theorem 1.3 - 2D sheared patches, monotonicity, inscribed rectangles):
+  320 points (4 rectangles x 64 grid points on [-1,1]^2 verifying x >= 1.62, h*x^2 < 0.096,
+  d(a^2)/dx < -0.52; 4 x 16 boundary/interior points of printed Table 3 closed rectangles
+  verifying strict interior containment |s| < 1 and |t| < 1). Violations: 0.
+- Scan E (Lemma 4.1 and Theorem 1.4 - regular charts, timelike gradients, exponents, L^2 blow-up):
+  320 points (200 points across 5 spins, 8 radial locations including r_-, r_+, r_c, and
+  5 polar angles to 1e-5 from poles verifying timelike gradient bounds, interior light-cone
+  signs, and regular-chart nondegeneracy; 120 (beta, sigma) points verifying indicial shift
+  1 + beta + i*sigma, prefactor floor beta*(1+beta) > 0, and L^2 transition at beta = 1/2).
+  Violations: 0.
+
+Summary: 1527/1527 boundary-hypothesis scan points passed (0 violations); 50000/50000
+outward decimal formatting tests passed; 63/63 published bound checks passed; 58/58 -O0 == -O2
+replay pairs verified; all paired sabotage controls verified.

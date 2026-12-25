@@ -1,0 +1,31 @@
+{
+  "title": "Spin-1 electromagnetic Teukolsky mode stability for sixteen branches and linearized strong cosmic censorship on Kerr-de Sitter black holes",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/kerr-ds-spin1-em-scc",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove three results for Maxwell fields (spin s = -1) on subextremal Kerr-de Sitter black holes. First, near (a/M, Lambda M^2) = (1/2, 3/50), eight angular branches with m &gt; 0 and their eight reflections have no mode with Im(omega) &gt;= 0 away from the stationary sector omega = 0. Second, along Lambda M^2 = 3/50 a continuous branch of m = 1 quasinormal modes exists for all a/M in [0.05148640814, 0.9656781735] with 0.0001692 &lt; beta &lt; 0.20564 and nonzero Cauchy-horizon coefficient, together with four certified open parameter rectangles. Third, wherever beta &lt; 1/2 and this coefficient is nonzero, generic smooth compactly supported Maxwell data fail to be locally square integrable at a controlled segment of the Cauchy horizon. The mode-stability and quasinormal-mode certificates are proved by deterministic zero-libm IEEE-754 binary64 directed-rounding C99 interval programs (-O0 and -O2 byte-identical across 58 paired jobs), backed by 27 exact hexadecimal joins, 36-digit mpmath cross-checks, and SymPy/mpmath.iv reconstruction checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Kerr-de Sitter",
+    "Maxwell equations",
+    "Teukolsky equation",
+    "mode stability",
+    "strong cosmic censorship",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,2 @@
+KdS 2D electromagnetic Teukolsky s=-1, m=1: x0=2.065429688 dx=0.000244141 h0=0.02000427246 dh=7.62939e-06 gam=13.7
+FAIL 2D patch (beta)

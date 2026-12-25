@@ -1,0 +1,6 @@
+ms_O2: fma/hwsqrt/x87=0 libm=0 ldmxcsr=1
+ms_O0: fma/hwsqrt/x87=0 libm=0 ldmxcsr=1
+1d_O2: fma/hwsqrt/x87=0 libm=0 ldmxcsr=1
+1d_O0: fma/hwsqrt/x87=0 libm=0 ldmxcsr=1
+2d_O2: fma/hwsqrt/x87=0 libm=0 ldmxcsr=1
+2d_O0: fma/hwsqrt/x87=0 libm=0 ldmxcsr=1

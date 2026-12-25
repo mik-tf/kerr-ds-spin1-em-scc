@@ -1,0 +1,12 @@
+KdS Teukolsky s=-1, M=1, Lambda=0.06, a=0.5, m=1
+r_- in [0.1339191116, 0.1339191126]
+r_+ in [2.065546848, 2.065546863]
+r_c in [5.711902503, 5.711902545]
+kappa_+ in [0.1548147116, 0.1548147128], kappa_c in [0.08386385991, 0.08386386053], Omega_+ in [0.1107055884, 0.1107055893], Omega_c in [0.01520874124, 0.01520874135]
+radial schedule: Frobenius r_+ -> 2.958496094, 1 steps, match at r = 3.265380859, 3 steps, Frobenius 4.984619141 <- r_c; N = 60, angular N = 72
+float mode (HEURISTIC, not certified): w = 0.229907776858 -0.062725076271 i, lambda = 0.897077798754 +0.035485912970 i
+control square [0.2299346924, 0.22996521] x [-0.06274414062, -0.06271362305]
+lambda branch: unique zero of A(w,.) in the square |Re - (0.896484)|, |Im - (0.0351562)| <= 2 for all w in the rectangle: CERTIFIED (1 boxes, 32 A-evaluations)
+contour: 64 certified pieces, 2182 A-evaluations, 64 F-evaluations
+RESULT m=1: winding number W = 0, i.e. exactly 0 zero(s) of F(w, lam(w)) in the closed rectangle
+TOTAL m=1: 2322 A-evaluations, 73 F-evaluations, 1 lambda boxes, 64 contour pieces

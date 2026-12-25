@@ -1,0 +1,15 @@
+[PASS] tetrad: l = d_r in the outgoing chart
+[PASS] tetrad: l.l = n.n = m.m = l.m = n.m = 0, l.n = -1, m.mbar = 1
+[PASS] inverse metric from the tetrad
+[PASS] no Delta in the outgoing metric or its inverse at Delta = 0 (smooth across H_c^+ and CH_R^+)
+[PASS] rho_NP = -1/(r - i a z) from [l, m] = conj(rho) m, and alpha* + beta = pi*
+[PASS] Teukolsky operator is regular at Delta = 0 in the outgoing chart
+constant k = 1
+[PASS] H2  div F[A_psi] = k div((T psi/Sigma) l^m) for arbitrary psi, k a nonzero constant
+[PASS] H3a F[A_psi](l, m) = 0 for arbitrary psi
+F[A](l, mbar) = c d_r^2 psi with c = 1  (sqrt2 normalisations included)
+[PASS] H3b F[A_psi](l, mbar) = c d_r^2 psi for arbitrary psi, c a nonzero constant
+[PASS] H4a pure gauge fields have F = 0
+[PASS] H4b stationary electric charge field solves Maxwell with phi_0 = phi_2 = 0, phi_1 smooth at Delta = 0: phi_1 (r - i a z)^2 / Xi = -1/2
+[PASS] H4b stationary magnetic charge field solves Maxwell with phi_0 = phi_2 = 0, phi_1 smooth at Delta = 0: phi_1 (r - i a z)^2 / Xi = I/2
+ALL PASS

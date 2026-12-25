@@ -1,0 +1,28 @@
+[PASS] KdS inverse metric g * g^{-1} = I
+[PASS] KdS metric determinant det(g) = -(rho^2 sin(theta) / Xi^2)^2
+[PASS] Timelike gradient norm identity: rho^2 g^{-1}(d(v - Xi r), d(v - Xi r)) + Xi^2 r^2 = -Xi^2*(a^2 cos^2(theta) Xi/Delta_theta + h r^2 (r^2+a^2) + 2 M r) <= 0
+[PASS] Timelike gradient norm identity: rho^2 g^{-1}(d(u + Xi r), d(u + Xi r)) + Xi^2 r^2 = -Xi^2*(a^2 cos^2(theta) Xi/Delta_theta + h r^2 (r^2+a^2) + 2 M r) <= 0
+[PASS] Interior r-gradient: rho^2 g^{-1}(d(v - Xi r), dr) = Xi (r^2 + a^2 - Delta)
+[PASS] Interior opposite-cone identity: rho^2 g^{-1}(d tau_in, d tau_out) = -Delta b^2 + Xi^2 a^2 sin^2/Delta_theta - Xi^2(r^2+a^2)^2/Delta
+[PASS] Outgoing-chart metric g_out has NO 1/Delta denominator identically on Delta=0 (regular across H_c^+ and CH_R^+): g_rr=0, g_ur=-1/(a**2*h + 1)
+[PASS] Ingoing-chart metric g_in has NO 1/Delta denominator identically on Delta=0 (regular across H_R^+): g_rr=0, g_vr=1/(a**2*h + 1)
+[PASS] Kinnersley tetrad satisfies all Newman-Penrose inner products on Kerr-de Sitter
+[PASS] In outgoing chart (u, r, theta, phi_o), Kinnersley l_Kin = d_r exactly!
+[PASS] Kinnersley tetrad (l, n, m, mbar) is completely smooth (no 1/Delta) across H_c^+ and CH_R^+: n_out=[(a**4*h + a**2*h*r**2 + a**2 + r**2)/(a**2*cos(theta)**2 + r**2), (M*r + (a**2 + r**2)*(h*r**2 - 1)/2)/(a**2*cos(theta)**2 + r**2), 0, (a**3*h + a)/(a**2*cos(theta)**2 + r**2)]
+[PASS] Kinnersley l_Kin is an affine null geodesic on Kerr-de Sitter: nabla_{l_Kin} l_Kin = 0
+[PASS] Kinnersley NP spin coefficient epsilon_NP = 0 identically on Kerr-de Sitter (so GHP thorn = d_r)
+[PASS] Boosted tetrad (Delta l_Kin, Delta^{-1} n_Kin, m, mbar) is smooth across H_R^+ in ingoing chart: l_in=[2*a**4*h + 2*a**2*h*r**2 + 2*a**2 + 2*r**2, -2*M*r - (a**2 + r**2)*(h*r**2 - 1), 0, 2*a*(a**2*h + 1)], n_in=[0, -1/(2*a**2*cos(theta)**2 + 2*r**2), 0, 0]
+[PASS] First-order system equals Delta u'' + (s+1) Delta' u' + (G/Delta) u = 0
+[PASS] At s = -1 the first-derivative term vanishes: Delta u'' + (G/Delta) u = 0
+[PASS] Indicial exponents at a simple root of Delta are i K/Delta' and -s - i K/Delta'
+[PASS] d_y^2 y^{1+beta+i sigma} = (1+beta+i sigma)(beta+i sigma) y^{beta-1+i sigma}
+[PASS] |(1+beta+i sigma)(beta+i sigma)| >= beta(1+beta) > 0 for beta > 0, sigma real
+[PASS] int_eps^1 y^{2 beta-2} dy = (1 - eps^{2 beta-1})/(2 beta-1) for beta != 1/2 and -log eps at 1/2: divergent iff beta <= 1/2
+[PASS] Radial ODE conjugation symmetry: G(-w*, -m, lam*) = conjugate(G(w, m, lam))
+[PASS] Angular ODE conjugation symmetry: Q(-z; -w*, -m, lam*) = conjugate(Q(z; w, m, lam))
+[PASS] Exact angular potential decomposition (singular part >= 0 + bounded remainder)
+[PASS] Certified Lebesgue constant Lambda_24 <= 3.1: Lambda_24 <= 3.01293233542
+[PASS] Certified Hermite constant E0 <= 1.5561e-16: E0 in [1.55605318365e-16, 1.55605318365e-16]
+[PASS] Certified 32-gon apothem (rad=2.52) > 2.5
+[PASS] d(a^2)/dx < 0 on [1.4375, 2.216796875] and a^2 > 0 at the right end: sup derivative <= -0.608303, a^2(right end) >= 0.00265085
+ALL PASS

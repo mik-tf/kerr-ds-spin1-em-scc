@@ -1,0 +1,5 @@
+KdS electromagnetic Teukolsky s=-1, Lambda M^2 = 3/50, m = 1, start x = r_+ = 1.90625, a in [0.6910153701, 0.6910153752]
+   1 x=[1.875,1.90625] a=[0.6910152172,0.7197144046] beta in [0.04677983981,0.05333493451] |W_CH|>0.1131688309 c=0.0018 tau=9.2e-11
+CERTIFIED for every real a in [0.6910153752, 0.7197141388]: 0.04677983981 < beta_EM(a) < 0.05333493451, |W_CH(a)| > 0.1131688309; 1 linked patches, a half-width from 0.0143 to 0.0143
+START x=0x1.e8p+0 w=0x1.106568e988e46p-2,-0x1.f2b2b025644ccp-5 lam=0x1.aaf4badc4a976p-1,0x1.a2be1ccf4ea46p-5 tau=0x1.92e5ec1f8f06fp-34 r=0x1.2dba9a9d00e7cp-32
+END   x=0x1.ep+0 w=0x1.174de5a920021p-2,-0x1.ee6a18f3af2bp-5 lam=0x1.a4ba3c8c4a0aep-1,0x1.b5eb799e255f5p-5 tau=0x1.92e5ec1f8f06fp-34 r=0x1.2dba9a9d00e7cp-32

@@ -1,0 +1,7 @@
+KdS Teukolsky s=-1, M=1, Lambda=0.06, a=0.5, m=5
+r_- in [0.1339191116, 0.1339191126]
+r_+ in [2.065546848, 2.065546863]
+r_c in [5.711902503, 5.711902545]
+kappa_+ in [0.1548147116, 0.1548147128], kappa_c in [0.08386385991, 0.08386386053], Omega_+ in [0.1107055884, 0.1107055893], Omega_c in [0.01520874124, 0.01520874135]
+radial schedule: Frobenius r_+ -> 2.958496094, 1 steps, match at r = 3.265380859, 3 steps, Frobenius 4.984619141 <- r_c; N = 60, angular N = 72
+lamtest w = 0.1 +0.05 i: square about lambda_l: 1 zero(s); square about lambda_l and lambda_l+1: 2 zero(s)

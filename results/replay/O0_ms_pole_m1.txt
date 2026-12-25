@@ -1,0 +1,8 @@
+KdS Teukolsky s=-1, M=1, Lambda=0.06, a=0.5, m=1
+r_- in [0.1339191116, 0.1339191126]
+r_+ in [2.065546848, 2.065546863]
+r_c in [5.711902503, 5.711902545]
+kappa_+ in [0.1548147116, 0.1548147128], kappa_c in [0.08386385991, 0.08386386053], Omega_+ in [0.1107055884, 0.1107055893], Omega_c in [0.01520874124, 0.01520874135]
+radial schedule: Frobenius r_+ -> 2.958496094, 1 steps, match at r = 3.265380859, 3 steps, Frobenius 4.984619141 <- r_c; N = 60, angular N = 72
+pole sabotage square [0.007400512695, 0.0230255127] x [-0.09167480469, -0.07604980469]
+FAIL: Frobenius pole inside
