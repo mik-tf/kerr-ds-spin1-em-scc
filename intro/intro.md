@@ -20,7 +20,7 @@ header-includes:
 
 **Keywords.** Kerr-de Sitter black hole; Maxwell equations; Cauchy horizon; strong cosmic censorship; computer-assisted proof; introductory text.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641774](https://doi.org/10.5281/zenodo.25641774). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ## The question {#sec.question .unnumbered}
 

@@ -23,7 +23,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Kerr-de Sitter, Maxwell equations, Teukolsky equation, mode stability, strong cosmic censorship, interval arithmetic.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641774](https://doi.org/10.5281/zenodo.25641774). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -358,7 +358,7 @@ Together, the winding exclusions, continuous branch and rectangle certificates, 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/kerr-ds-spin1-em-scc; the archived DOI is added in version 1.0.1. Programs are in `code/` (`kds_spin1_cert.c`, `kds_spin1_scc_cert.c`, `kds_spin1_scc_2d.c`, `link_check.py`, `verify_mpmath.py`, `verify_spin1_reconstruction.py`, `verify_maxwell_hertz.py`, `replay.sh`, `replay_spot.sh`, and `make_figures.py`), and archived outputs are in `results/`. All three C99 certifiers are compiled with GCC 13.3.0 using strict IEEE-754 flags (`-std=c99`, `-fno-fast-math`, `-ffp-contract=off`, `-frounding-math`, `-mno-fma`, `-fno-builtin`) with zero `libm`, FMA, hardware square-root, or x87 instructions, and all 58 paired runs in `results/replay/` produce byte-identical outputs and exit codes at `-O0` and `-O2` (`results/o0_o2_compare.txt`).
+The code and data are archived at https://github.com/mik-tf/kerr-ds-spin1-em-scc (DOI: 10.5281/zenodo.25641774). Programs are in `code/` (`kds_spin1_cert.c`, `kds_spin1_scc_cert.c`, `kds_spin1_scc_2d.c`, `link_check.py`, `verify_mpmath.py`, `verify_spin1_reconstruction.py`, `verify_maxwell_hertz.py`, `replay.sh`, `replay_spot.sh`, and `make_figures.py`), and archived outputs are in `results/`. All three C99 certifiers are compiled with GCC 13.3.0 using strict IEEE-754 flags (`-std=c99`, `-fno-fast-math`, `-ffp-contract=off`, `-frounding-math`, `-mno-fma`, `-fno-builtin`) with zero `libm`, FMA, hardware square-root, or x87 instructions, and all 58 paired runs in `results/replay/` produce byte-identical outputs and exit codes at `-O0` and `-O2` (`results/o0_o2_compare.txt`).
 
 # Use of AI {#sec.ai .unnumbered}
 

@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-25. (DOI to be added)
+Version 1.0.1, 2026-12-25. (DOI: [10.5281/zenodo.25641774](https://doi.org/10.5281/zenodo.25641774))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641774.svg)](https://doi.org/10.5281/zenodo.25641774)
 
 A computer-assisted and analytic proof establishing spin-1 (`s = -1`) electromagnetic Teukolsky mode stability on sixteen harmonic branches near `(a/M, Lambda M^2) = (1/2, 3/50)`, certified `m = 1` quasinormal mode branches with `beta < 1/2` and nonzero Cauchy-horizon connection coefficient along a continuous spin interval and four open 2D rectangles, and generic smooth-data `phi_0` blow-up outside `L^2_loc` at the Cauchy horizon of subextremal Kerr-de Sitter black holes.
 
